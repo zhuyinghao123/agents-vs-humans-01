@@ -7,6 +7,9 @@ and also prints it to stdout.
 
 import os
 
+# The thesis: by the end of 2027 AI agents ship better everyday apps,
+# because they grind through edge cases before lunch and never punt a
+# fix to the next sprint, the way human teams do.
 SENTENCE = "By the end of 2027, AI agents will ship better everyday apps than humans, because they test a thousand edge cases before lunch and never say 'we'll fix it in the next sprint'."
 
 
